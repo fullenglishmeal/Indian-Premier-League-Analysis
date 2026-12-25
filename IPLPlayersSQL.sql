@@ -10,7 +10,7 @@ group by Team
 order by 'Total Payroll' ASC
 
 
---What is the average for each team?
+--What is the average player payout for each team?
 select AVG(price_in_cr) as 'Average player price', Team
 from IPLPlayers
 group by Team;
